@@ -1,0 +1,142 @@
+.profile-card {
+  max-width: 400px;
+  margin: 50px auto;
+  background-color: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 4px solid #34d399; /* green border */
+  margin-bottom: 0.5rem;
+}
+.username {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #111827;
+}
+.user-title {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* XP Section */
+.xp-section {
+  margin-bottom: 1.5rem;
+}
+.xp-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #4b5563;
+  margin-bottom: 0.25rem;
+}
+.xp-bar-bg {
+  width: 100%;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+}
+.xp-bar-fill {
+  height: 8px;
+  background-color: #34d399;
+  border-radius: 9999px;
+  transition: width 0.3s ease-in-out;
+}
+
+/* Stats Row */
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.stat-value {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #10b981;
+}
+.stat-value.completed {
+  color: #3b82f6;
+}
+.stat-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Badges */
+.badges-section h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+.badges-row {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+.badge-card {
+  flex: 0 0 auto;
+  background-color: #f9fafb;
+  padding: 0.5rem 0.75rem;
+  border-radius: 1rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+.badge-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+.badge-icon {
+  font-size: 1.5rem;
+}
+.badge-name {
+  font-size: 0.625rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+/* Buttons */
+.buttons-row {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.edit-btn {
+  background-color: #34d399;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  font-weight: 500;
+  transition: 0.2s;
+}
+.edit-btn:hover {
+  background-color: #059669;
+}
+.settings-btn {
+  background-color: #e5e7eb;
+  color: #374151;
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  font-weight: 500;
+  transition: 0.2s;
+}
+.settings-btn:hover {
+  background-color: #d1d5db;
+}

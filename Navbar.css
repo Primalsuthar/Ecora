@@ -1,0 +1,143 @@
+/* 🌍 Page base */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #262693;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(31, 86, 124); /* dark overlay */
+  z-index: -1;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navbar-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.navbar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  left: 0;
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: linear-gradient(90deg, #e8f5e9 0%, #c8e6c9 100%);
+  padding: 10px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border: 2px solid #4caf50;
+  z-index: 5;
+}
+
+/* Nav items */
+.nav-item {
+  text-decoration: none;
+  font-weight: 600;
+  color: #256029;
+  background: rgba(76, 175, 80, 0.07);
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  margin: 10px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: linear-gradient(90deg, #66bb6a 0%, #43a047 100%);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.18);
+}
+
+/* ---------------- BEE CARTOON ---------------- */
+.bee-wrapper {
+  position: absolute;
+  top: -28px;
+  left: 0;
+}
+
+/* Bee flying animation */
+.navbar-cartoon {
+  position: relative;
+  top: 80%;left: 10%;
+  width: 150px;
+  height: 90px;
+  z-index: 999;
+  transform-origin: center center;
+  pointer-events: none;
+  animation: beeFlight 10s ease-in-out infinite;
+  transition: width 0.3s ease;
+  
+}
+
+/* Stop bee and enlarge on hover */
+.bee-wrapper:hover .navbar-cartoon {
+  animation-play-state: paused;
+  width: 170px;
+  height: auto;
+}
+
+/* Smooth movement with flips */
+@keyframes beeFlight {
+  0% {
+    left: 8%;
+    transform: translateY(8px) scaleX(-1); /* facing right */
+  }
+  49.999% {
+    left: calc(92% - 70px);
+    transform: translateY(8px) scaleX(-1); /* still facing right */
+  }
+  50% {
+    left: calc(92% - 70px);
+    transform: translateY(8px) scaleX(1); /* flip to face left */
+  }
+  99.999% {
+    left: 8%;
+    transform: translateY(8px) scaleX(1); /* still facing left */
+  }
+  100% {
+    left: 8%;
+    transform: translateY(8px) scaleX(-1); /* flip back to right */
+  }
+}
+
+/* ---------------- INFO TOOLTIP ---------------- */
+.bee-info {
+  position: absolute;
+  top: 80px;
+  left: 10px;
+  background: linear-gradient(135deg, #f9fbe7, #e8f5e9);
+  color: #256029;
+  padding: 12px 16px;
+  border-radius: 12px;
+  width: 250px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  border: 1px solid #66bb6a;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease-in-out;
+  pointer-events: none;
+  z-index: 1000;
+  text-align: center;
+}
+
+/* Show tooltip on hover */
+.bee-wrapper:hover .bee-info {
+  opacity: 1;
+  transform: translateY(0);
+}

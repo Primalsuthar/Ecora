@@ -1,0 +1,351 @@
+.map-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.map-container {
+  position: relative;
+  width: 100%; /* or fixed width if needed */
+  height: auto;
+}
+
+.main-map {
+  width: 100%;
+  height: auto;
+}
+
+/* Clickable polygonal area styled as rectangle for simplicity */
+.clickable-area {
+  position: absolute;
+  top: 350px;    /* Adjust according to where you want it */
+  right: 210px;   /* Adjust according to where you want it */
+  width: 140px;  /* Adjust size */
+  height: 100px; /* Adjust size */
+  cursor: pointer;
+  /* background-color: rgba(244, 246, 244, 0.1);  */
+  /* transition: background-color 0.3s ease; */
+}
+
+
+.main-map {
+  width: 100%;
+  display: block;
+}
+.pollution-cloud1{
+  position: absolute;
+  top: 69%;
+  left: 32%;
+  width: 80px;
+  pointer-events: none;
+  opacity: 0.7;
+  transform: rotate(-28deg);
+}
+.pollution-cloud2{
+  position: absolute;
+  top: 47%;
+  left: 46%;
+  width: 80px;
+  pointer-events: none;
+  opacity: 0.7;
+  transform: rotate(166deg);
+}
+.pollution-cloud3{
+  position: absolute;
+  top: 71%;
+  left: 50%;
+  width: 80px;
+  pointer-events: none;
+  opacity: 0.7;
+  transform: rotate(-28deg);
+}
+.pollution-cloud5{
+  position: absolute;
+  top: 69%;
+  left: 32%;
+  width: 80px;
+  pointer-events: none;
+  opacity: 0.7;
+  transform: rotate(-28deg);
+}
+.pollution-cloud4{
+  position: absolute;
+  top: 72%;
+  left: 25%;
+  width: 80px;
+  pointer-events: none;
+  opacity: 0.7;
+  transform: rotate(-28deg);
+}
+.text-overlay {
+  display: none;
+  position: absolute;
+  top: 0%;
+  left: 100%;
+  width: 100%;
+  padding: 10px;
+  background: rgba(0, 128, 0, 0.7);
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  box-sizing: border-box;
+
+}
+
+.image-container {
+  top: 15%;
+  left: 67%;
+  position: absolute;
+  display: inline-block;
+}
+
+.image-container:hover .text-overlay {
+  display: block;
+}
+.wind-power  {
+  width: 100px;
+}
+
+.wind-power1 {
+  width: 60px;
+  left: 82px;
+}
+.image-container:hover{
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* image-container */
+
+
+.text-overlay1 {
+  display: none;
+  position: absolute;
+  top: 0%;
+  left: 10px;
+  width: 280px;
+  padding: 10px;
+  background: rgba(158, 95, 71, 0.7);
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  box-sizing: border-box;
+  text-shadow: 1px 1px 2px rgb(0, 0, 0);
+
+}
+.image-container1 {
+  top: 15%;
+  left: 0;
+  position: absolute;
+  display: inline-block;
+}
+
+.image-container1:hover .text-overlay1 {
+  display: block;
+}
+
+.image-container1:hover{
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.jcb1 {
+  width: 80px;
+  transform: rotate(32deg);
+  top: 20px;
+  left: 250px;
+  position: absolute;
+}
+
+.deforestation {
+  position: absolute;
+  top: px;
+  left: 200px;
+  width: 75px;
+  opacity: 0.9;
+}
+
+/* air pollution */
+
+.pollution-text {
+  display: none;
+  position: absolute;
+  top: 0px;
+  left: 10px;
+  width: 280px;
+  padding: 10px;
+  background: rgba(179, 179, 179, 0.7);
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  box-sizing: border-box;
+  text-shadow: 1px 1px 2px rgb(0, 0, 0);
+}
+.pollution-cloud-wrapper {
+  top: 24%;
+  left: 1%;
+  position: absolute;
+  display: inline-block;
+}
+
+.pollution-cloud-wrapper:hover .pollution-text {
+  display: block;
+}
+
+.pollution-cloud-wrapper:hover{
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.pollution-cloud{
+  width: 150px;
+  left: 236px;
+  top: 22px;
+  position: absolute;
+  opacity: 0.9;
+}
+
+/* sun ans solar panel */
+
+.text-overlay2 {
+  display: none;
+  position: absolute;
+  top: 0%;
+  left: 10px;
+  width: 280px;
+  padding: 10px;
+  background: rgba(255, 255, 59, 0.7);
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  border-radius: 5px;
+  box-sizing: border-box;
+  text-shadow: 1px 1px 2px rgb(0, 0, 0);
+
+}
+.image-container2 {
+  top: 14%;
+  left: 79%;
+  position: absolute;
+  display: inline-block;
+}
+
+.image-container2:hover .text-overlay2 {
+  display: block;
+}
+
+.image-container2:hover{
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+.sun{
+  position: absolute;
+  top: 0%;
+  left: 70px;
+  width: 70px;
+  opacity: 0.7;
+}
+
+.solar-panel{
+  position: absolute;
+  top: 188px;
+  left: 60px;
+  width: 50px;
+  transform: rotate(20deg);
+}
+
+/* cloud works.,. */
+
+.cloud1{
+  position: absolute;
+  top: 54px;
+  left: -140px;
+  width: 260px;
+  opacity: 0.9;
+}
+
+.cloud2{
+  position: absolute;
+  top: 65px;
+  left: -80px;
+  width: 270px;
+  opacity: 0.8;
+}
+
+.cloud-text {
+  display: none;
+  position: absolute;
+  top: 0%;
+  left: 10px;
+  width: 280px;
+  padding: 10px;
+  background: rgba(125, 125, 125, 0.7);
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  border-radius: 5px;
+  box-sizing: border-box;
+  text-shadow: 1px 1px 2px rgb(0, 0, 0);
+
+}
+.cloud-container {
+  top: 4%;
+  left: 59%;
+  position: absolute;
+  display: inline-block;
+}
+
+.cloud-container:hover .cloud-text {
+  display: block;
+}
+
+.cloud-container:hover{
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* hero of city  */
+.herb{
+  position: absolute;
+  top: 45%;
+  left: -287px;
+  width: 450px;
+  opacity: 1;
+}
+.herb-text {
+  display: none;
+  position: absolute;
+  top: 10%;
+  left: -120%;
+  width: 200px;
+  padding: 10px;
+  background: linear-gradient(45deg, #ff0000, #ff9900);
+  color: #fff;
+  font-weight: bold;
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  box-sizing: border-box;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.herb-container {
+  top: 45%;
+  left: 11%;
+  position: absolute;
+  display: inline-block;
+}
+.herb-container:hover .herb-text {
+  display: block;
+}
+.herb-container:hover{
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+
+.clickable-map{
+  position: absolute;
+  top: 60px;   
+  left: 550px;  
+  width: 270px;  
+  height: 90px; 
+  cursor: pointer;
+}

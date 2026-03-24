@@ -1,0 +1,105 @@
+.score-container {
+  padding: 2rem;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+.score-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #16a34a;
+  margin-bottom: 2.5rem;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.stat-card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.stat-icon {
+  font-size: 2.5rem;
+}
+
+.stat-name {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #16a34a;
+  margin-top: 0.25rem;
+}
+
+/* Progress Bar */
+.progress-bar-bg {
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+  height: 8px;
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+.progress-bar-fill {
+  background-color: #16a34a;
+  height: 8px;
+  border-radius: 9999px;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+/* Leaderboard */
+.leaderboard-card {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.leaderboard-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #16a34a;
+  margin-bottom: 1.5rem;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.leaderboard-table th {
+  background-color: #bbf7d0;
+  font-weight: 600;
+}
+
+.leaderboard-table tr:hover {
+  background-color: #f3f4f6;
+}

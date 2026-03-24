@@ -1,0 +1,227 @@
+.climate-container {
+  text-align: center;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.animated-title {
+  font-size: 2rem;
+  animation: fadeIn 2s ease-in-out forwards;
+}
+
+.chart-area {
+  width: 90%;
+  max-width: 800px;
+  margin: auto;
+  animation: slideIn 1.5s ease-out;
+}
+
+.slider-area {
+  margin-top: 20px;
+}
+
+input[type="range"] {
+  width: 60%;
+}
+
+.year-display-container {
+  font-size: 1.2rem;
+  color: #ff6f61;
+  animation: pulse 1.5s infinite alternate;
+}
+
+.year-display {
+  font-weight: bold;
+  color: #d9534f;
+}
+
+.fun-fact {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #333;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.bounce-animation {
+  animation: bounce 1s ease infinite alternate;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-5px); }
+}
+
+.hero-image {
+  position: absolute;
+  bottom: 90px;
+  left: -85px;
+  width: 350px;
+  height: auto;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.gemin-dog {
+  position: absolute;
+  bottom: 70px;
+  right: -40px;
+  width: 250px;
+  height: auto;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.hero_talk1{
+  position: absolute;
+  bottom: 420px;
+  left: 130px;
+  width: 250px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 2px solid #ff6f61;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  pointer-events: none;
+}
+
+.hero_talk2{
+  position: absolute;
+  bottom: 420px;
+  left: 130px;
+  width: 250px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 2px solid #ff6f61;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  pointer-events: none;
+}
+
+.hero_talk3{
+  position: absolute;
+  bottom: 420px;
+  left: 130px;
+  width: 250px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 2px solid #ff6f61;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  pointer-events: none;
+}
+
+.hero_talk4{
+  position: absolute;
+  bottom: 420px;
+  left: 130px;
+  width: 250px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 2px solid #ff6f61;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  pointer-events: none;
+}
+
+.dog_talk1{
+  position: absolute;
+  bottom: 300px;
+  right: 90px;
+  width: 220px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 2px solid #39c034;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  pointer-events: none;
+}
+
+
+.dog_talk2{
+  position: absolute;
+  bottom: 300px;
+  right: 90px;
+  width: 220px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 2px solid #39c034;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  pointer-events: none;
+}
+
+
+.dog_talk3{
+  position: absolute;
+  bottom: 300px;
+  right: 90px;
+  width: 220px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 2px solid #39c034;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  pointer-events: none;
+}
+
+.dog_talk4{
+  position: absolute;
+  bottom: 300px;
+  right: 590px;
+  width: 290px;
+  height: auto;
+  background: linear-gradient(to right, rgb(186, 164, 208), rgb(231, 180, 224));
+  border: 2px solid #c04734;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #333;
+  pointer-events: none;
+}
+
+.dog_talk4:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease, width 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  width: 300px;
+  background: linear-gradient(to right, rgb(186, 164, 208), rgb(231, 180, 224));
+}

@@ -1,0 +1,67 @@
+.climate-change-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.climate-change-container video {
+  max-width: 90%;
+  border: 2px solid #4caf50;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.sayYes {
+  width: 450px;
+  height: auto;
+  color: #ffffff; /* White text for contrast */
+  font-weight: bold;
+  position: absolute;
+  background: linear-gradient(135deg, #2c3e50, #4ca1af); /* Deep blue to teal gradient for modern, fresh look */
+  padding: 10px 20px;
+  border-radius: 6px;
+  top: 40%;
+  left: 50%;
+  border-color: #16a085; /* Teal border */
+  border-width: 3px;
+  border-style: solid;
+  text-align: center;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  font-family: 'Arial Black', sans-serif;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.sayYes i {
+  font-size: 24px;
+  animation: pulse 1.5s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+}
+
+.sayYes:hover {
+  background: linear-gradient(135deg, #1abc9c, #16a085); /* Lighter teal shades on hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  transform: translate(-50%, -50%) scale(1.05);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  border-color: #0e6655; /* Darker teal border on hover */
+}
+
+
+
+
+

@@ -1,0 +1,131 @@
+.city-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 900px;
+  margin-left: 300px;
+  gap: 40px;
+  justify-content: center;
+  padding: 20px;
+  background-color: #e0f7fa;
+  top: 6%;
+  margin-top: 20px;
+}
+
+.element {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.element:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.emoji {
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.name {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  opacity: 0.5;
+}
+
+.overlay.good {
+  background-color: green;
+}
+
+.overlay.bad {
+  background-color: red;
+}
+
+/* Optional: Hover effects on emojis or text */
+.element.good:hover {
+  box-shadow: 0 8px 16px rgba(0,128,0,0.6);
+}
+
+.element.bad:hover {
+  box-shadow: 0 8px 16px rgba(255,0,0,0.6);
+}
+.hero-image {
+  position: absolute;
+  bottom: 90px;
+  left: -95px;
+  width: 350px;
+  height: auto;
+  opacity: 0.9;
+}
+
+.talk-hero {
+  position: absolute;
+  top: 180px;
+  left: 12%;
+  transform: translateX(-50%);
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: bold;
+  color: #333;
+  pointer-events: none;
+  text-align: center;
+
+  /* Animated gradient background */
+  background: linear-gradient(270deg, #a8edea, #fed6e3, #c1fba4, #ffe29f);
+  background-size: 800% 800%; /* expand for smooth movement */
+  animation: gradientBG 15s ease infinite;
+}
+
+/* Keyframes for smooth gradient animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.talk-dog {
+  position: absolute;
+  bottom: 399px;
+  right: -1%;
+  transform: translateX(-50%);
+  width: 220px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  padding: 10px;
+  font-size:bold;
+  font-weight: bold;
+  color: #333;
+  pointer-events: none;
+  text-align: center;
+  background: linear-gradient(270deg, #a8edea, #fed6e3, #c1fba4, #ffe29f);
+  background-size: 800% 800%; /* expand for smooth movement */
+  animation: gradientBG 15s ease infinite;
+}
+.gemin-dog {
+  position: absolute;
+  bottom: 70px;
+  right: -80px;
+  width: 350px;
+  height: auto;
+  opacity: 0.9;
+  pointer-events: none;
+}

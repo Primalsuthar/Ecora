@@ -1,0 +1,146 @@
+.Earth {
+  width: 45%;
+margin-left: 450px;
+margin-top: -1%;
+box-shadow: 0px 10px 600px #2d4273;
+}
+.Hero {
+  position: absolute;
+  top: 33%;
+  left: -7%;
+  width: 400px;
+  height: auto;
+}
+
+.Boy {
+  position: absolute;
+  bottom: 15%;
+  right: -6%;
+  width: 350px;
+  height: auto;
+}
+
+.clickable_area {
+  position: absolute;
+  top: 350px;   
+  right: 580px;  
+  width: 30px;  
+  height: 50px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.IndiaMap {
+  position: absolute;
+  top: 6%;
+  right: 0%;
+  width: 450px;
+  height: auto;
+  box-shadow: 0px 10px 600px #2d4273;
+}
+
+.Boy1{
+    position: absolute;
+    bottom: 15%;
+    left: 15%;
+    width: 350px;
+    height: auto;
+    transform: scaleZ(2);
+}
+
+.boy1_text{
+    position: absolute;
+    padding: 5px;
+    margin-left: 20px;
+    margin-top: 110px;
+    width: 440px;
+     top: 0%;
+    background: linear-gradient(to right, #ddbed3, #7cdd71);
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+}
+
+.Boy_1{
+    position: absolute;
+    top: 35%;
+    right: 5%;
+    width: 290px;
+    height: 50px ;
+    background: linear-gradient(-150deg, rgb(190, 241, 201), rgb(233, 235, 213));
+    border: 2px solid bisque;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.Hero_1{
+  position: absolute;
+  padding: 5px;
+  border: 3px solid rgb(255, 253, 253);
+  width: 370px;
+  background : linear-gradient(150deg, rgb(218, 245, 255), rgb(197, 208, 208));
+  border-radius: 10px;
+  margin-top: -620px;
+  margin-left: 90px;
+}
+
+.clickable_area1{
+    position: absolute;
+  top: 650px;   
+  left: 490px;  
+  width: 50px;  
+  height: 50px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.clickable_area2{
+    position: absolute;
+  top: 650px;   
+  left: 595px;  
+  width: 70px;  
+  height: 50px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.clickable_area3{
+    position: absolute;
+  top: 650px;   
+  right: 730px;  
+  width: 70px;  
+  height: 50px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.clickable_area4{
+    position: absolute;
+  top: 650px;   
+  right: 636px;  
+  width: 40px;  
+  height: 50px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.clickable_area5{
+    position: absolute;
+  top: 650px;   
+  right: 530px;  
+  width: 50px;  
+  height: 50px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.clickable_area6{
+    position: absolute;
+  top: 650px;   
+  right: 420px;  
+  width: 70px;  
+  height: 50px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
